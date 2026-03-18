@@ -1,0 +1,54 @@
+{
+  "usuario": [
+    {
+      "id": "1",
+      "nome": "Juliana",
+      "email": "juju@email",
+      "password": "juju123"
+    },
+    {
+      "id": "2",
+      "nome": "Danilo",
+      "email": "dandan@email",
+      "password": "dandan123"
+    },
+    {
+      "id": "d16c",
+      "email": "juju@wmail",
+      "password": "18392d"
+    },
+    {
+      "id": "202e",
+      "nome": "Felipe",
+      "email": "lipe@email",
+      "password": "lipe123"
+    }
+  ],
+  "contatos": [
+    {
+      "id": "1",
+      "usuarioId": 2,
+      "nome": "Stefany",
+      "telefone": "81900000000"
+    },
+    {
+      "nome": "Tania",
+      "usuarioId": 1,
+      "telefone": "81911111111222",
+      "id": "2"
+    },
+    {
+      "id": "dd25",
+      "nome": "tentativa",
+      "usuarioId": "1",
+      "telefone": "123344235"
+    },
+    {
+      "id": "2a7a",
+      "nome": "Lisbon",
+      "usuarioId": "1",
+      "telefone": "123456"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
